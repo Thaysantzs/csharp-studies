@@ -1,15 +1,36 @@
+
 {
-  "version": "0.2.0",
-  "configurations": [
-    {
-      "name": ".NET Debug",
-      "type": "coreclr",
-      "request": "launch",
-      "program": "${workspaceFolder}/src/Estudos/bin/Debug/net10.0/Estudos.dll",
-      "args": [],
-      "cwd": "${workspaceFolder}/src/Estudos",
-      "console": "integratedTerminal",
-      "preLaunchTask": "build"
-    }
-  ]
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Estudos",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Estudos",
+            "program": "${workspaceFolder}/src/Estudos/bin/Debug/net10.0/Estudos.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "DataAccess",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build DataAccess",
+            "program": "${workspaceFolder}/DataAccess/bin/Debug/net10.0/DataAccess.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/DataAccess",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "WebApi",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build WebApi",
+            "program": "${workspaceFolder}/WebApi/bin/Debug/net10.0/WebApi.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/WebApi",
+            "console": "integratedTerminal"
+        }
+    ]
 }

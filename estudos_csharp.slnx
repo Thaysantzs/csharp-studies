@@ -5,4 +5,9 @@
   <Folder Name="/tests/">
     <Project Path="tests/Estudos.Tests/Estudos.Tests.csproj" />
   </Folder>
+  <Folder Name="/DataAccess/">
+    <Project Path="DataAccess/DataAccess.csproj" />
+  </Folder>
+  <Folder Name="/WebApi/" />
+  <Project Path="WebApi/WebApi.csproj" />
 </Solution>

@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProduct xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Product>
+    <Id>1</Id>
+    <Description>Laptop, 16GB RAM</Description>
+    <Price>1299.99</Price>
+  </Product>
+  <Product>
+    <Id>2</Id>
+    <Description>Wireless Mouse</Description>
+    <Price>29.99</Price>
+  </Product>
+  <Product>
+    <Id>3</Id>
+    <Description>Mechanical Keyboard</Description>
+    <Price>89.99</Price>
+  </Product>
+  <Product>
+    <Id>4</Id>
+    <Description>Monitor 24" Full HD</Description>
+    <Price>199.99</Price>
+  </Product>
+  <Product>
+    <Id>5</Id>
+    <Description>External HDD 1TB</Description>
+    <Price>79.99</Price>
+  </Product>
+  <Product>
+    <Id>6</Id>
+    <Description>USB-C Docking Station</Description>
+    <Price>129.49</Price>
+  </Product>
+  <Product>
+    <Id>7</Id>
+    <Description>Gaming Headset</Description>
+    <Price>59.99</Price>
+  </Product>
+  <Product>
+    <Id>8</Id>
+    <Description>Office Chair</Description>
+    <Price>249.99</Price>
+  </Product>
+  <Product>
+    <Id>9</Id>
+    <Description>Smartphone 128GB</Description>
+    <Price>799.99</Price>
+  </Product>
+  <Product>
+    <Id>10</Id>
+    <Description>Bluetooth Speaker</Description>
+    <Price>49.99</Price>
+  </Product>
+  <Product>
+    <Id>11</Id>
+    <Description>Graphics Card RTX 3060</Description>
+    <Price>349.99</Price>
+  </Product>
+  <Product>
+    <Id>12</Id>
+    <Description>Ergonomic Mouse Pad</Description>
+    <Price>14.99</Price>
+  </Product>
+  <Product>
+    <Id>13</Id>
+    <Description>4K UHD Monitor</Description>
+    <Price>499.99</Price>
+  </Product>
+  <Product>
+    <Id>14</Id>
+    <Description>High-Speed HDMI Cable</Description>
+    <Price>9.99</Price>
+  </Product>
+  <Product>
+    <Id>15</Id>
+    <Description>Mechanical Pencil</Description>
+    <Price>2.99</Price>
+  </Product>
+  <Product>
+    <Id>16</Id>
+    <Description>Noise Cancelling Headphones</Description>
+    <Price>299.99</Price>
+  </Product>
+  <Product>
+    <Id>17</Id>
+    <Description>Power Bank 20000mAh</Description>
+    <Price>39.99</Price>
+  </Product>
+  <Product>
+    <Id>18</Id>
+    <Description>Wireless Earbuds</Description>
+    <Price>119.99</Price>
+  </Product>
+  <Product>
+    <Id>19</Id>
+    <Description>USB Flash Drive 128GB</Description>
+    <Price>22.49</Price>
+  </Product>
+  <Product>
+    <Id>20</Id>
+    <Description>Portable SSD 500GB</Description>
+    <Price>89.99</Price>
+  </Product>
+  <Product>
+    <Id>21</Id>
+    <Description>Smartwatch Series 6</Description>
+    <Price>399.99</Price>
+  </Product>
+  <Product>
+    <Id>22</Id>
+    <Description>Adjustable Standing Desk</Description>
+    <Price>499.99</Price>
+  </Product>
+  <Product>
+    <Id>23</Id>
+    <Description>Laptop Stand</Description>
+    <Price>39.99</Price>
+  </Product>
+  <Product>
+    <Id>24</Id>
+    <Description>External GPU Enclosure</Description>
+    <Price>279.99</Price>
+  </Product>
+  <Product>
+    <Id>25</Id>
+    <Description>Surge Protector with USB</Description>
+    <Price>34.99</Price>
+  </Product>
+  <Product>
+    <Id>26</Id>
+    <Description>Smart Light Bulb</Description>
+    <Price>12.99</Price>
+  </Product>
+  <Product>
+    <Id>27</Id>
+    <Description>VR Headset</Description>
+    <Price>599.99</Price>
+  </Product>
+  <Product>
+    <Id>28</Id>
+    <Description>Wireless Charging Pad</Description>
+    <Price>24.99</Price>
+  </Product>
+  <Product>
+    <Id>29</Id>
+    <Description>Electric Scooter</Description>
+    <Price>899.99</Price>
+  </Product>
+  <Product>
+    <Id>30</Id>
+    <Description>Dash Cam</Description>
+    <Price>79.99</Price>
+  </Product>
+  <Product>
+    <Id>31</Id>
+    <Description>Graphics Tablet</Description>
+    <Price>179.99</Price>
+  </Product>
+  <Product>
+    <Id>32</Id>
+    <Description>3D Printer</Description>
+    <Price>449.99</Price>
+  </Product>
+  <Product>
+    <Id>33</Id>
+    <Description>Mechanical Gaming Mouse</Description>
+    <Price>59.99</Price>
+  </Product>
+  <Product>
+    <Id>34</Id>
+    <Description>Compact Mechanical Keyboard</Description>
+    <Price>99.99</Price>
+  </Product>
+  <Product>
+    <Id>35</Id>
+    <Description>Streaming Webcam</Description>
+    <Price>69.99</Price>
+  </Product>
+  <Product>
+    <Id>36</Id>
+    <Description>Tripod Stand</Description>
+    <Price>29.99</Price>
+  </Product>
+  <Product>
+    <Id>37</Id>
+    <Description>Microphone for Podcasting</Description>
+    <Price>149.99</Price>
+  </Product>
+  <Product>
+    <Id>38</Id>
+    <Description>Wireless Presentation Remote</Description>
+    <Price>19.99</Price>
+  </Product>
+  <Product>
+    <Id>39</Id>
+    <Description>Document Scanner</Description>
+    <Price>199.99</Price>
+  </Product>
+  <Product>
+    <Id>40</Id>
+    <Description>High-Speed Portable SSD</Description>
+    <Price>139.99</Price>
+  </Product>
+  <Product>
+    <Id>41</Id>
+    <Description>PC Case with RGB</Description>
+    <Price>109.99</Price>
+  </Product>
+  <Product>
+    <Id>42</Id>
+    <Description>Liquid CPU Cooler</Description>
+    <Price>129.99</Price>
+  </Product>
+  <Product>
+    <Id>43</Id>
+    <Description>PCIe NVMe SSD 1TB</Description>
+    <Price>149.99</Price>
+  </Product>
+  <Product>
+    <Id>44</Id>
+    <Description>WiFi 6 Router</Description>
+    <Price>179.99</Price>
+  </Product>
+  <Product>
+    <Id>45</Id>
+    <Description>External Blu-ray Drive</Description>
+    <Price>79.99</Price>
+  </Product>
+  <Product>
+    <Id>46</Id>
+    <Description>Budget Gaming Mouse</Description>
+    <Price>29.99</Price>
+  </Product>
+  <Product>
+    <Id>47</Id>
+    <Description>Premium Desk Lamp</Description>
+    <Price>49.99</Price>
+  </Product>
+  <Product>
+    <Id>48</Id>
+    <Description>Ergonomic Keyboard Wrist Rest</Description>
+    <Price>19.99</Price>
+  </Product>
+  <Product>
+    <Id>49</Id>
+    <Description>NAS Storage Server</Description>
+    <Price>599.99</Price>
+  </Product>
+  <Product>
+    <Id>50</Id>
+    <Description>Smart Thermostat</Description>
+    <Price>249.99</Price>
+  </Product>
+  <Product>
+    <Id>51</Id>
+    <Description>Compact Power Strip</Description>
+    <Price>21.99</Price>
+  </Product>
+  <Product>
+    <Id>52</Id>
+    <Description>1080p Projector</Description>
+    <Price>399.99</Price>
+  </Product>
+  <Product>
+    <Id>53</Id>
+    <Description>Standing Desk Converter</Description>
+    <Price>129.99</Price>
+  </Product>
+  <Product>
+    <Id>54</Id>
+    <Description>Desktop Microphone</Description>
+    <Price>99.99</Price>
+  </Product>
+  <Product>
+    <Id>55</Id>
+    <Description>Smart Doorbell Camera</Description>
+    <Price>199.99</Price>
+  </Product>
+  <Product>
+    <Id>56</Id>
+    <Description>Noise-Isolating Earbuds</Description>
+    <Price>89.99</Price>
+  </Product>
+  <Product>
+    <Id>57</Id>
+    <Description>Waterproof Bluetooth Speaker</Description>
+    <Price>59.99</Price>
+  </Product>
+  <Product>
+    <Id>58</Id>
+    <Description>Laptop Cooling Pad</Description>
+    <Price>29.99</Price>
+  </Product>
+  <Product>
+    <Id>59</Id>
+    <Description>Home Security Camera</Description>
+    <Price>149.99</Price>
+  </Product>
+  <Product>
+    <Id>60</Id>
+    <Description>Smart Plug with Alexa</Description>
+    <Price>24.99</Price>
+  </Product>
+  <Product>
+    <Id>61</Id>
+    <Description>Gaming Laptop</Description>
+    <Price>1499.99</Price>
+  </Product>
+  <Product>
+    <Id>62</Id>
+    <Description>Wireless Keyboard and Mouse</Description>
+    <Price>69.99</Price>
+  </Product>
+  <Product>
+    <Id>63</Id>
+    <Description>Robot Vacuum Cleaner</Description>
+    <Price>299.99</Price>
+  </Product>
+  <Product>
+    <Id>64</Id>
+    <Description>Mechanical RGB Keyboard</Description>
+    <Price>109.99</Price>
+  </Product>
+  <Product>
+    <Id>65</Id>
+    <Description>Compact Wireless Mouse</Description>
+    <Price>34.99</Price>
+  </Product>
+  <Product>
+    <Id>66</Id>
+    <Description>USB Hub 10 Ports</Description>
+    <Price>49.99</Price>
+  </Product>
+  <Product>
+    <Id>67</Id>
+    <Description>Ultrawide Monitor 34 Inch</Description>
+    <Price>699.99</Price>
+  </Product>
+  <Product>
+    <Id>68</Id>
+    <Description>Portable Charger 10000mAh</Description>
+    <Price>29.99</Price>
+  </Product>
+  <Product>
+    <Id>69</Id>
+    <Description>Smart Ceiling Fan</Description>
+    <Price>199.99</Price>
+  </Product>
+  <Product>
+    <Id>70</Id>
+    <Description>Wireless HDMI Adapter</Description>
+    <Price>79.99</Price>
+  </Product>
+  <Product>
+    <Id>71</Id>
+    <Description>Smartphone Gimbal</Description>
+    <Price>119.99</Price>
+  </Product>
+  <Product>
+    <Id>72</Id>
+    <Description>Smart Alarm Clock</Description>
+    <Price>49.99</Price>
+  </Product>
+  <Product>
+    <Id>73</Id>
+    <Description>Smart Home Hub</Description>
+    <Price>129.99</Price>
+  </Product>
+  <Product>
+    <Id>74</Id>
+    <Description>Cordless Vacuum Cleaner</Description>
+    <Price>249.99</Price>
+  </Product>
+  <Product>
+    <Id>75</Id>
+    <Description>1080p Video Capture Card</Description>
+    <Price>179.99</Price>
+  </Product>
+  <Product>
+    <Id>76</Id>
+    <Description>High-Fidelity Soundbar</Description>
+    <Price>349.99</Price>
+  </Product>
+  <Product>
+    <Id>77</Id>
+    <Description>4K Smart TV 55 Inch</Description>
+    <Price>899.99</Price>
+  </Product>
+  <Product>
+    <Id>78</Id>
+    <Description>WiFi Mesh System</Description>
+    <Price>299.99</Price>
+  </Product>
+  <Product>
+    <Id>79</Id>
+    <Description>Budget Wireless Earbuds</Description>
+    <Price>39.99</Price>
+  </Product>
+  <Product>
+    <Id>80</Id>
+    <Description>Ergonomic Laptop Backpack</Description>
+    <Price>59.99</Price>
+  </Product>
+  <Product>
+    <Id>81</Id>
+    <Description>Noise-Isolating Gaming Headset</Description>
+    <Price>89.99</Price>
+  </Product>
+  <Product>
+    <Id>82</Id>
+    <Description>USB Condenser Microphone</Description>
+    <Price>139.99</Price>
+  </Product>
+  <Product>
+    <Id>83</Id>
+    <Description>Fingerprint Smart Lock</Description>
+    <Price>199.99</Price>
+  </Product>
+  <Product>
+    <Id>84</Id>
+    <Description>Bike Computer with GPS</Description>
+    <Price>169.99</Price>
+  </Product>
+  <Product>
+    <Id>85</Id>
+    <Description>Wireless Surround Sound System</Description>
+    <Price>599.99</Price>
+  </Product>
+  <Product>
+    <Id>86</Id>
+    <Description>Raspberry Pi 4 Model B</Description>
+    <Price>79.99</Price>
+  </Product>
+  <Product>
+    <Id>87</Id>
+    <Description>Mechanical Gaming Chair</Description>
+    <Price>349.99</Price>
+  </Product>
+  <Product>
+    <Id>88</Id>
+    <Description>Portable Air Conditioner</Description>
+    <Price>349.99</Price>
+  </Product>
+  <Product>
+    <Id>89</Id>
+    <Description>Foldable Solar Panel</Description>
+    <Price>149.99</Price>
+  </Product>
+  <Product>
+    <Id>90</Id>
+    <Description>Smart Exercise Bike</Description>
+    <Price>999.99</Price>
+  </Product>
+  <Product>
+    <Id>91</Id>
+    <Description>Electric Standing Desk</Description>
+    <Price>699.99</Price>
+  </Product>
+  <Product>
+    <Id>92</Id>
+    <Description>Smart Indoor Garden</Description>
+    <Price>159.99</Price>
+  </Product>
+  <Product>
+    <Id>93</Id>
+    <Description>Professional DSLR Camera</Description>
+    <Price>1999.99</Price>
+  </Product>
+  <Product>
+    <Id>94</Id>
+    <Description>Digital Drawing Tablet</Description>
+    <Price>249.99</Price>
+  </Product>
+  <Product>
+    <Id>95</Id>
+    <Description>Wireless Smart Glasses</Description>
+    <Price>299.99</Price>
+  </Product>
+  <Product>
+    <Id>96</Id>
+    <Description>USB-C to HDMI Adapter</Description>
+    <Price>19.99</Price>
+  </Product>
+  <Product>
+    <Id>97</Id>
+    <Description>Drone with 4K Camera</Description>
+    <Price>1299.99</Price>
+  </Product>
+  <Product>
+    <Id>98</Id>
+    <Description>Outdoor Camping Solar Generator</Description>
+    <Price>699.99</Price>
+  </Product>
+  <Product>
+    <Id>99</Id>
+    <Description>Bluetooth Car Adapter</Description>
+    <Price>34.99</Price>
+  </Product>
+  <Product>
+    <Id>100</Id>
+    <Description>Portable Espresso Machine</Description>
+    <Price>119.99</Price>
+  </Product>
+</ArrayOfProduct>

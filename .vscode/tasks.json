@@ -1,26 +1,36 @@
+
 {
-  "version": "2.0.0",
-  "tasks": [
-    {
-      "label": "build",
-      "command": "dotnet",
-      "type": "process",
-      "args": [
-        "build",
-        "${workspaceFolder}/src/Estudos"
-      ],
-      "problemMatcher": "$msCompile",
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      }
-    },
-    {
-      "type": "dotnet",
-      "task": "build",
-      "group": "build",
-      "problemMatcher": [],
-      "label": "dotnet: build"
-    }
-  ]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build Estudos",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/Estudos.csproj"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "build DataAccess",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/DataAccess/DataAccess.csproj"
+            ],
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "build WebApi",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/WebApi/WebApi.csproj"
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
 }

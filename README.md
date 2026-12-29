@@ -50,6 +50,7 @@ This project was created to document my learning journey as I improve my backend
 
 ```bash
 src/
+ ├── DataStructures   
  ├── 01_Intro
  ├── 02_Conditionals
  ├── 03_Loops
